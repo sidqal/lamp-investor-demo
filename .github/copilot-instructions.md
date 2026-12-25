@@ -1,0 +1,2 @@
+# Lamp LDS instructions
+Read docs/LDS-001-brand-theme.md through docs/LDS-005-implementation.md before UI edits. Follow Fluent UI v9, shared tokens, light/dark/system, and finance formatting. Sidebar hidden by default, hover-to-reveal on pointer devices, click/tap for touch, optional pin on wide screens, persistent preference. Never fabricate real financial data or screening outcomes. Add tests and state deviations. This is a static investor demo; do not add backend functionality unless explicitly requested.

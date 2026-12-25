@@ -1,0 +1,12 @@
+{
+  "color": {
+    "brand": {
+      "$type": "color",
+      "$value": "#245A91"
+    },
+    "accent": {
+      "$type": "color",
+      "$value": "#E9AA24"
+    }
+  }
+}

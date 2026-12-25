@@ -1,0 +1,20 @@
+{
+  "color": {
+    "surface": {
+      "$type": "color",
+      "$value": "#24272B"
+    },
+    "canvas": {
+      "$type": "color",
+      "$value": "#181B1F"
+    },
+    "positive": {
+      "$type": "color",
+      "$value": "#76D9A0"
+    },
+    "negative": {
+      "$type": "color",
+      "$value": "#FF9C94"
+    }
+  }
+}
